@@ -38,10 +38,10 @@
 - Can be given a command to execute and monitor
 - Can monitor all processes with a given command name
 - I captured a number of pidstat samples of the liquidsoap server running on worker-node-3
-    - On average it used 15% of total cpu time (system has 8 logical cores, so really about 1.8%)
+    - On average it used 15% of 1 logical core (system has 8 logical cores, so really about 1.8% total)
         - 14.19% of cpu time was spent in user space
         - 1% of cpu time was spent in system space
-        - 0% of cpu time was spent in iowait
+        - 0% of cpu time was spent in wait
     - 33.37 context switches per second, 0.7 involuntary context switches per second
 
 ## /proc/{pid}/stat
@@ -50,7 +50,7 @@
     - PID
     - State
     - Thread Count
-    - Context Switch counts
+    - Voluntary/Involuntary Context Switch counts
 
 ## perf
 - Ran perf against the liquidsoap server on worker-node-3
